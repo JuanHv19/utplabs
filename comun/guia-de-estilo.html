@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-store">
+<title>UTPLabs · Guía de estilo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous" referrerpolicy="no-referrer">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<a class="salto" href="#contenido">Saltar al contenido</a>
+
+<div class="barra-tope">
+  <div class="contenedor">
+    <span>UTPLabs · sistema de diseño</span>
+    <nav class="barra-tope-enlaces"><a href="../index.html">Volver a la portada</a></nav>
+  </div>
+</div>
+
+<header class="cabecera">
+  <div class="contenedor">
+    <a class="logo" href="../index.html"><span class="logo-img" aria-hidden="true"></span></a>
+    <span class="portal-nombre">Guía de estilo</span>
+  </div>
+</header>
+
+<main id="contenido" class="vista">
+<div class="contenedor">
+
+  <span class="antetitulo">Referencia visual</span>
+  <h1 class="mt-3">Las piezas, <span class="marca">una por una</span></h1>
+  <p class="bajada mt-3">El sistema de diseño UTP.</p>
+  <details class="mas-info"><summary>Más información</summary><p class="sutil">Paleta de la UTP (rojo #D3052D sobre negro y blanco) y estilo de elementos tomado de
+    prensalink.com: Libre Franklin para todo —titulares y cuerpo, como en la web de la UTP—, bordes capilares de 0.8&nbsp;px, radios
+    cortos y sombras anchas casi invisibles. Cada pantalla de los ocho portales se arma con lo que hay en esta
+    página; si algo no está acá, primero se agrega acá.</p></details>
+
+  <!-- ---------------- Color ---------------- -->
+  <h2 class="mt-5 mb-3">1 · Color</h2>
+  <div class="muestra">
+    <h4>Marca</h4>
+    <div class="rejilla rejilla-4">
+      <div><div class="ficha-color" style="background:var(--rojo)"></div><strong class="fuerte">Rojo UTP</strong><div class="mini">--rojo · #D3052D</div></div>
+      <div><div class="ficha-color" style="background:var(--rojo-hondo)"></div><strong class="fuerte">Rojo hondo</strong><div class="mini">--rojo-hondo · #9D0322</div></div>
+      <div><div class="ficha-color" style="background:var(--tinta)"></div><strong class="fuerte">Tinta</strong><div class="mini">--tinta · #050505</div></div>
+      <div><div class="ficha-color" style="background:var(--tinta-3)"></div><strong class="fuerte">Tinta 3</strong><div class="mini">--tinta-3 · #262626</div></div>
+      <div><div class="ficha-color" style="background:var(--papel-2)"></div><strong class="fuerte">Papel 2</strong><div class="mini">--papel-2 · #F7F7F7</div></div>
+      <div><div class="ficha-color" style="background:var(--papel-3)"></div><strong class="fuerte">Hueso</strong><div class="mini">--papel-3 · #F1EFEC</div></div>
+      <div><div class="ficha-color" style="background:var(--linea)"></div><strong class="fuerte">Capilar</strong><div class="mini">--linea · #E2E2E2</div></div>
+      <div><div class="ficha-color" style="background:var(--gris-texto)"></div><strong class="fuerte">Gris texto</strong><div class="mini">--gris-texto · #444444</div></div>
+    </div>
+    <p class="sutil mt-3">Rojo solo para acción.</p>
+    <details class="mas-info"><summary>Más información</summary><p class="sutil">El rojo se usa para la acción y para el acento, nunca como fondo de superficies grandes.
+      Las áreas oscuras van en negro, no en rojo.</p></details>
+  </div>
+
+  <!-- ---------------- Tipografía ---------------- -->
+  <h2 class="mt-5 mb-3">2 · Tipografía</h2>
+  <div class="muestra">
+    <span class="antetitulo">Antetítulo · versalitas rojas</span>
+    <h1 class="mt-3">Titular en Libre Franklin 800</h1>
+    <h2 class="mt-3">Segundo nivel, la misma familia</h2>
+    <h3 class="mt-3">Tercer nivel para tarjetas y paneles</h3>
+    <p class="bajada mt-3">Explica el titular.</p>
+    <details class="mas-info"><summary>Más información</summary><p class="sutil">Bajada en Libre Franklin, un punto más grande que el cuerpo y en gris oscuro. Es la
+      línea que explica el titular.</p></details>
+    <p class="mt-3">Cuerpo a 16 px.</p>
+    <details class="mas-info"><summary>Más información</summary><p class="sutil">Cuerpo normal a 16&nbsp;px con interlínea 1.55. <strong class="fuerte">Negrita para el dato que
+      importa</strong>, <span class="sutil">gris para lo secundario</span> y <code class="codigo">RES-000101</code>
+      en monoespaciada para todo lo que sea un código: reservas, aulas, materiales, boletas y códigos de error como
+      <code class="codigo">CANAL_NO_PERMITIDO</code>.</p></details>
+    <p class="mt-3">Marca en 2 o 3 palabras.</p>
+    <details class="mas-info"><summary>Más información</summary><p class="sutil">La <span class="marca">marca roja</span> va detrás de dos o tres palabras del titular, nunca de
+      una frase entera.</p></details>
+  </div>
+
+  <!-- ---------------- Botones ---------------- -->
+  <h2 class="mt-5 mb-3">3 · Botones</h2>
+  <div class="muestra">
+    <div class="muestra-fila">
+      <button class="btn btn-primario">Acción principal</button>
+      <button class="btn btn-tinta">Acción en negro</button>
+      <button class="btn btn-contorno">Contorno</button>
+      <button class="btn btn-contorno btn-pildora">Iniciar sesión</button>
+      <button class="btn btn-linea">Secundaria</button>
+      <button class="btn btn-fantasma">Fantasma</button>
+      <button class="btn btn-peligro">Cancelar reserva</button>
+      <button class="btn btn-primario" disabled>Deshabilitado</button>
+    </div>
+    <div class="muestra-fila mt-3">
+      <button class="btn btn-primario btn-chico">Chico</button>
+      <button class="btn btn-primario">Normal</button>
+      <button class="btn btn-primario btn-grande">Grande</button>
+      <button class="btn-icono" aria-label="Filtrar"><i class="fa-solid fa-sliders"></i></button>
+    </div>
+    <p class="sutil mt-3">Un primario por pantalla.</p>
+    <details class="mas-info"><summary>Más información</summary><p class="sutil">Un solo botón primario por pantalla. El botón que destruye algo va con
+      <code class="codigo">.btn-peligro</code> y, si toca datos del sistema, además pide contraseña.</p></details>
+  </div>
+
+  <!-- ---------------- Estados ---------------- -->
+  <h2 class="mt-5 mb-3">4 · Estados y etiquetas</h2>
+  <div class="muestra">
+    <h4>Estados: color y texto, nunca solo color</h4>
+    <div class="muestra-fila">
+      <span class="estado estado-ok">Aprobada</span>
+      <span class="estado estado-espera">En espera</span>
+      <span class="estado estado-alto">Rechazada</span>
+      <span class="estado estado-curso">En curso</span>
+      <span class="estado estado-neutro">Cumplida</span>
+      <span class="estado estado-frio">Redirigido</span>
+    </div>
+    <p class="mini mt-2">Seis clases para todo.</p>
+    <details class="mas-info"><summary>Más información</summary><p class="sutil">Las mismas seis clases sirven para todo. Los estados de cuenta que mira el SAE, por ejemplo,
+      no traen piezas nuevas: son estas con otro texto.</p></details>
+    <div class="muestra-fila">
+      <span class="estado estado-ok">Activa</span>
+      <span class="estado estado-espera">Sin activar</span>
+      <span class="estado estado-alto">Bloqueada</span>
+      <span class="estado estado-neutro">Sin rol</span>
+      <span class="estado estado-ok">Conectado</span>
+    </div>
+    <h4 class="mt-4">Etiquetas</h4>
+    <div class="muestra-fila">
+      <span class="etiqueta">Química</span>
+      <span class="etiqueta etiqueta-rojo">Comprar</span>
+      <span class="etiqueta etiqueta-tinta">Prioritario</span>
+      <span class="etiqueta etiqueta-contorno">Lima Centro</span>
+      <span class="etiqueta etiqueta-bot">UTPLabs Bot</span>
+      <span class="etiqueta etiqueta-critica">Tarea crítica</span>
+      <span class="punto-aviso">3</span>
+    </div>
+  </div>
+
+  <!-- ---------------- Formularios ---------------- -->
+  <h2 class="mt-5 mb-3">5 · Formularios</h2>
+
+  <div class="panel mb-4">
+    <span class="antetitulo">Norma</span>
+    <h3 class="mt-2">Cómo se escribe un campo</h3>
+    <p class="sutil mt-2">Copiada del login UTP.</p>
+    <details class="mas-info"><summary>Más información</summary><p class="sutil">Copiada del login real de la universidad, <code class="codigo">sso.example.org</code>.
+      Vale para los ocho portales, para los modales y para los filtros. En JavaScript se arma con
+      <code class="codigo">UI.campo(control, { etiqueta, ayuda })</code>, que pone las tres piezas en su sitio.</p></details>
+    <div class="tabla-caja mt-4">
+      <table class="tabla tabla-compacta">
+        <thead><tr><th>Pieza</th><th>Qué dice</th><th>Ejemplo</th></tr></thead>
+        <tbody>
+          <tr><td><strong class="fuerte">Etiqueta</strong></td><td>Nombra el dato. Nunca falta.</td><td>Código UTP</td></tr>
+          <tr><td><strong class="fuerte">Placeholder</strong></td><td>Dice qué hacer, en imperativo y en segunda persona.</td><td>Ingresa tu código</td></tr>
+          <tr><td><strong class="fuerte">Ayuda</strong></td><td>El ejemplo y la regla, debajo del campo.</td><td>Ejemplo: U99000000. No escribas @utp.edu.pe.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="aviso mt-4">
+      <i class="fa-solid fa-circle-exclamation"></i>
+      <span>Nunca al revés. Un ejemplo puesto de placeholder (<code class="codigo">U99000000</code>) se lee como
+        un valor ya escrito, y encima desaparece al primer tecleo, que es justo cuando hacía falta. Y un
+        placeholder que repite la etiqueta no agrega nada.</span>
+    </div>
+  </div>
+
+  <div class="muestra">
+    <div class="campos-2">
+      <div class="campo">
+        <label for="g1">Código del acompañante</label>
+        <input id="g1" type="text" placeholder="Ingresa el código del acompañante">
+        <span class="campo-ayuda">Ejemplo: U99000002. Se valida con ^U\d{8}$ y se muestra el nombre antes de agregarlo.</span>
+      </div>
+      <div class="campo con-error">
+        <label for="g2">Contraseña</label>
+        <input id="g2" type="password" value="12345">
+        <span class="campo-error">La contraseña no coincide.</span>
+      </div>
+      <div class="campo">
+        <label for="g3">Tipo de laboratorio</label>
+        <select id="g3"><option>Todos</option><option>Química</option><option>Cómputo</option></select>
+      </div>
+      <div class="campo buscador">
+        <label for="g4">Buscar material</label>
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input id="g4" type="search" placeholder="Busca por nombre o código">
+      </div>
+    </div>
+    <div class="campo">
+      <label for="g5">Comentario obligatorio</label>
+      <textarea id="g5" placeholder="Describe qué le pasó al material"></textarea>
+      <span class="campo-ayuda">Lo lee el coordinador en su buzón. Sin comentario no se guarda el cambio.</span>
+    </div>
+    <div class="muestra-fila">
+      <label class="check"><input type="checkbox" checked> Asistió</label>
+      <label class="check"><input type="checkbox"> Anfitrión</label>
+      <label class="radio"><input type="radio" name="g" checked> Roto completamente</label>
+      <label class="radio"><input type="radio" name="g"> Dañado parcialmente</label>
+      <label class="interruptor"><input type="checkbox" checked> Tarea activa</label>
+      <label class="interruptor"><input type="checkbox" checked disabled> Crítica, no se apaga</label>
+    </div>
+    <h4 class="mt-4">Enlace dentro del formulario</h4>
+    <p class="sutil mb-2">Acción secundaria.</p>
+    <details class="mas-info"><summary>Más información</summary><p class="sutil">Para la acción secundaria que no navega a ninguna parte, como el
+      «Restablecer contraseña» del login de la UTP. Va como <code class="codigo">&lt;button&gt;</code>.</p></details>
+    <div class="muestra-fila">
+      <button class="enlace" type="button">No puedo entrar a mi cuenta</button>
+    </div>
+  </div>
+
+  <div class="muestra">
+    <h4>Lista de filas</h4>
+    <p class="sutil mb-2">Dato a la izquierda.</p>
+    <details class="mas-info"><summary>Más información</summary><p class="sutil">Los materiales de un aula, los integrantes de un grupo, los productos de una boleta.
+      Dato a la izquierda, estado o monto a la derecha.</p></details>
+    <ul class="lista-filas">
+      <li><span class="crece">Bureta graduada 25 ml</span>
+        <span class="fila-apretada"><span class="mini">2 de 3</span>
+        <span class="estado estado-ok">Disponible</span></span></li>
+      <li><span class="crece">Matraz Erlenmeyer 250 ml</span>
+        <span class="fila-apretada"><span class="mini">0 de 1</span>
+        <span class="estado estado-neutro">No disponible</span></span></li>
+      <li><span class="crece">Mandil de laboratorio</span>
+        <span class="fila-apretada"><span class="mini">S/ 38.00</span>
+        <span class="etiqueta etiqueta-rojo">Comprar</span></span></li>
+    </ul>
+  </div>
+
+  <div class="muestra">
+    <h4>Boleta de compra</h4>
+    <p class="sutil mb-2">La boleta de la compra.</p>
+    <details class="mas-info"><summary>Más información</summary><p class="sutil">Lo que abre el alumno desde la notificación de una compra aceptada, para mostrársela al
+      encargado. Se arma con <code class="codigo">.boleta</code> dentro de un modal; la dibuja
+      <code class="codigo">UI.ventanaCompra(compra)</code>, que con una compra rechazada muestra el motivo.</p></details>
+    <div class="boleta" style="max-width:460px">
+      <div class="entre">
+        <div><div class="mini">Universidad Tecnológica del Perú · Sede Lima Centro</div>
+          <code class="codigo">BOL-00051</code></div>
+        <span class="estado estado-ok">Aceptada</span>
+      </div>
+      <ul class="lista-filas">
+        <li><span class="crece"><strong class="fuerte">Mandil de laboratorio</strong><div class="mini">S/ 38.00 c/u</div></span>
+          <span class="mono">× 3</span><span class="mono">S/ 114.00</span></li>
+        <li><span class="crece"><strong class="fuerte">Lentes de seguridad</strong><div class="mini">S/ 15.00 c/u</div></span>
+          <span class="mono">× 3</span><span class="mono">S/ 45.00</span></li>
+      </ul>
+      <div class="entre mt-3"><strong class="fuerte">Total</strong><span class="cifra-chica">S/ 159.00</span></div>
+    </div>
+  </div>
+
+  <div class="muestra">
+    <h4>Horario semanal del aula</h4>
+    <p class="sutil mb-2">Las horas ya tomadas.</p>
+    <details class="mas-info"><summary>Más información</summary><p class="sutil">Las horas ya tomadas: las clases fijas del ciclo, con curso, sección y docente, y
+      las reservas aprobadas de otros grupos. Cada celda ocupada lleva texto, no solo color.</p></details>
+    <div class="horario-caja">
+      <div class="horario">
+        <div></div>
+        <div class="horario-cabeza">Lun</div><div class="horario-cabeza">Mar</div>
+        <div class="horario-cabeza">Mié</div><div class="horario-cabeza">Jue</div>
+        <div class="horario-cabeza">Vie</div><div class="horario-cabeza">Sáb</div>
+        <div class="horario-hora">07:00</div>
+        <div class="horario-celda horario-clase"><strong>Química General</strong><span>Sección 24187</span></div>
+        <div class="horario-celda horario-libre">Libre</div>
+        <div class="horario-celda horario-libre">Libre</div>
+        <div class="horario-celda horario-libre">Libre</div>
+        <div class="horario-celda horario-libre">Libre</div>
+        <div class="horario-celda horario-libre">Libre</div>
+        <div class="horario-hora">09:00</div>
+        <div class="horario-celda horario-libre">Libre</div>
+        <div class="horario-celda horario-reserva"><strong>Reservado</strong><span>Otro grupo</span></div>
+        <div class="horario-celda horario-libre">Libre</div>
+        <div class="horario-celda horario-libre">Libre</div>
+        <div class="horario-celda horario-clase"><strong>Química General</strong><span>Sección 21735</span></div>
+        <div class="horario-celda horario-libre">Libre</div>
+        <div class="horario-hora">11:00</div>
+        <div class="horario-celda horario-espera"><strong>RES-000102</strong><span>Por aprobar</span></div>
+        <div class="horario-celda horario-cerrado"><strong>Cerrado</strong><span>Mantenimiento</span></div>
+        <div class="horario-celda horario-libre">Libre</div>
+        <div class="horario-celda horario-libre">Libre</div>
+        <div class="horario-celda horario-libre">Libre</div>
+        <div class="horario-celda horario-libre">Libre</div>
+        <div class="horario-hora">13:00</div>
+        <div class="horario-celda horario-mantenimiento"><strong>Mantenimiento</strong><span>13:00 a 15:00</span></div>
+        <div class="horario-celda horario-mantenimiento"><strong>Mantenimiento</strong><span>13:00 a 15:00</span></div>
+        <div class="horario-celda horario-mantenimiento"><strong>Mantenimiento</strong><span>13:00 a 15:00</span></div>
+        <div class="horario-celda horario-mantenimiento"><strong>Mantenimiento</strong><span>13:00 a 15:00</span></div>
+        <div class="horario-celda horario-mantenimiento"><strong>Mantenimiento</strong><span>13:00 a 15:00</span></div>
+        <div class="horario-celda horario-mantenimiento"><strong>Mantenimiento</strong><span>13:00 a 15:00</span></div>
+      </div>
+    </div>
+    <p class="sutil mt-2">Uso en JavaScript.</p>
+    <details class="mas-info"><summary>Más información</summary><p class="sutil">En JavaScript: <code class="codigo">UI.horarioSemanal(aula, { semana, conEspera, etiquetaReserva })</code>.
+      El alumno lo usa sin códigos ajenos; coordinación, con las solicitudes en espera.
+      <code class="codigo">.horario-mantenimiento</code> es el mantenimiento diario del aula: gris rayado, para que no se
+      confunda con una clase (rojo rayado) ni con un cierre del laboratorio (<code class="codigo">.horario-cerrado</code>, gris punteado).</p></details>
+  </div>
+
+  <div class="muestra">
+    <h4>Barra de avance</h4>
+    <p class="sutil mb-2">Lleva el número.</p>
+    <details class="mas-info"><summary>Más información</summary><p class="sutil">El cierre de ciclo no se completa hasta el 100 %. La barra lleva el número, no solo el largo.</p></details>
+    <div class="avance" style="max-width:520px">
+      <div class="avance-cabeza"><span>6 de 9 materiales verificados</span><strong class="fuerte mono">67 %</strong></div>
+      <div class="avance-barra" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="67"><div class="avance-relleno" style="width:67%"></div></div>
+    </div>
+    <div class="avance avance-completo mt-3" style="max-width:520px">
+      <div class="avance-cabeza"><span>9 de 9 materiales verificados</span><strong class="fuerte mono">100 %</strong></div>
+      <div class="avance-barra" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><div class="avance-relleno" style="width:100%"></div></div>
+    </div>
+  </div>
+
+  <!-- ---------------- Tarjetas ---------------- -->
+  <h2 class="mt-5 mb-3">6 · Tarjetas, paneles y cifras</h2>
+  <div class="rejilla rejilla-3 mb-4">
+    <article class="tarjeta tarjeta-viva">
+      <div class="tarjeta-cabeza">
+        <div><h3>A-201</h3><p class="mini">Química · Lima Centro</p></div>
+        <span class="estado estado-ok">Disponible</span>
+      </div>
+      <div class="tramos">
+        <div class="tramo">Apertura<span>5 min</span></div>
+        <div class="tramo tramo-uso">Uso<span>1 h 30</span></div>
+        <div class="tramo">Cierre<span>25 min</span></div>
+      </div>
+      <div class="tarjeta-pie">
+        <span class="mini">Capacidad 24</span>
+        <button class="btn btn-primario btn-chico">Reservar</button>
+      </div>
+    </article>
+
+    <article class="tarjeta tarjeta-foto tarjeta-viva">
+      <img src="img/Quimica.jpeg" alt="Laboratorio de química">
+      <div class="tarjeta-foto-cuerpo">
+        <h4>Con fotografía</h4>
+        <p class="sutil mt-1">Toma color al pasar.</p>
+        <details class="mas-info"><summary>Más información</summary><p class="sutil">La foto entra desaturada y toma color al pasar el cursor: el color de la página lo pone
+          el rojo, no la foto.</p></details>
+      </div>
+    </article>
+
+    <div class="panel">
+      <span class="antetitulo">Panel</span>
+      <h3 class="mt-2">Radio 18, sombra ancha</h3>
+      <p class="sutil mt-2">Modales y paneles.</p>
+      <details class="mas-info"><summary>Más información</summary><p class="sutil">Para modales, paneles laterales y bloques de resumen.</p></details>
+      <div class="filo mt-3"><strong class="fuerte">Filo rojo</strong> para la regla del negocio que hay que leer sí o sí.</div>
+    </div>
+  </div>
+
+  <div class="metricas mb-4">
+    <div class="metrica"><div class="cifra">14</div><p class="metrica-pie">solicitudes en espera</p></div>
+    <div class="metrica"><div class="cifra">3</div><p class="metrica-pie">tareas fallidas en la última hora</p></div>
+    <div class="metrica"><div class="cifra">S/ 420</div><p class="metrica-pie">daño reportado al SAE</p></div>
+    <div class="metrica"><div class="cifra">00:42</div><p class="metrica-pie">retención por vencer</p></div>
+  </div>
+
+  <div class="muestra">
+    <h4>Ficha de un objeto</h4>
+    <p class="sutil mb-2">Datos en pares.</p>
+    <details class="mas-info"><summary>Más información</summary><p class="sutil">Los datos de consulta en pares: el nombre del dato a la izquierda y su valor a la derecha; en
+      celular, uno debajo del otro. Va dentro del panel que sube desde abajo, con las acciones en el pie.
+      Se arma con <code class="codigo">&lt;dl class="ficha-datos"&gt;</code>.</p></details>
+    <dl class="ficha-datos" style="max-width:560px">
+      <dt>Código</dt><dd><code class="codigo">MAT-0114</code></dd>
+      <dt>Ubicación</dt><dd>A-201 · Laboratorio de Química I</dd>
+      <dt>Estado</dt><dd><span class="estado estado-ok">Buen estado</span></dd>
+      <dt>Valor de reposición</dt><dd><strong class="fuerte mono">S/ 48.00</strong>
+        <div class="mini">Es lo que se le cobra al alumno que lo rompe.</div></dd>
+    </dl>
+  </div>
+
+  <!-- ---------------- Tablas ---------------- -->
+  <h2 class="mt-5 mb-3">7 · Tablas</h2>
+  <div class="tabla-caja tabla-scroll mb-4">
+    <table class="tabla tabla-apilable">
+      <thead><tr><th>Código</th><th>Integrante</th><th>Estado</th><th class="derecha">Acción</th></tr></thead>
+      <tbody>
+        <tr><td data-etiqueta="Código"><code class="codigo">U99000000</code></td><td data-etiqueta="Integrante">Persona Demo 01 <span class="etiqueta">Anfitriona</span></td><td data-etiqueta="Estado"><span class="estado estado-ok">Presente</span></td><td data-etiqueta="Acción" class="derecha"><button class="btn btn-linea btn-chico">Desmarcar</button></td></tr>
+        <tr><td data-etiqueta="Código"><code class="codigo">U99000002</code></td><td data-etiqueta="Integrante">Persona Demo 02</td><td data-etiqueta="Estado"><span class="estado estado-espera">Sin marcar</span></td><td data-etiqueta="Acción" class="derecha"><button class="btn btn-linea btn-chico">Marcar</button></td></tr>
+        <tr><td data-etiqueta="Código"><code class="codigo">U99000003</code></td><td data-etiqueta="Integrante">Persona Demo 03</td><td data-etiqueta="Estado"><span class="estado estado-alto">No asistió</span></td><td data-etiqueta="Acción" class="derecha"><button class="btn btn-linea btn-chico">Marcar</button></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- ---------------- Calendario ---------------- -->
+  <h2 class="mt-5 mb-3">8 · Minicalendario y contador</h2>
+  <div class="muestra">
+    <div class="minicalendario-caja"><div class="minicalendario" style="max-width:700px">
+      <div class="dia-cabeza">lun</div><div class="dia-cabeza">mar</div><div class="dia-cabeza">mié</div>
+      <div class="dia-cabeza">jue</div><div class="dia-cabeza">vie</div><div class="dia-cabeza">sáb</div><div class="dia-cabeza">dom</div>
+      <div class="dia dia-hoy"><div class="dia-numero">15</div><button class="bloque-hora bloque-ocupado">09:00</button></div>
+      <div class="dia"><div class="dia-numero">16</div><button class="bloque-hora bloque-libre">09:00</button><button class="bloque-hora bloque-libre">11:00</button></div>
+      <div class="dia"><div class="dia-numero">17</div><button class="bloque-hora bloque-elegido">15:00</button></div>
+      <div class="dia"><div class="dia-numero">18</div><button class="bloque-hora bloque-cerrado">—</button></div>
+      <div class="dia"><div class="dia-numero">19</div><button class="bloque-hora bloque-libre">08:00</button></div>
+      <div class="dia"><div class="dia-numero">20</div><button class="bloque-hora bloque-cerrado">—</button></div>
+      <div class="dia"><div class="dia-numero">21</div><button class="bloque-hora bloque-cerrado">—</button></div>
+    </div></div>
+    <div class="leyenda mt-3">
+      <span><i style="background:var(--ok-velo);border-color:var(--ok)"></i> ✓ Disponible</span>
+      <span><i style="background:var(--alto-velo);border-color:var(--rojo)"></i> × Ocupado</span>
+      <span><i style="background:var(--papel);border-style:dashed"></i> – No se puede reservar</span>
+      <span><i style="background:var(--tinta);border-color:var(--tinta)"></i> ◉ Elegido</span>
+    </div>
+    <div class="mt-4">
+      <button class="ayuda-info" type="button">
+        <span class="ayuda-info-icono"><i class="fa-solid fa-info" aria-hidden="true"></i></span>
+        <span class="ayuda-info-texto">Toca el ícono para saber por qué no puedes reservar en ciertos horarios.</span>
+      </button>
+      <p class="sutil mt-2">Ayuda a pedido.</p>
+      <details class="mas-info"><summary>Más información</summary><p class="sutil"><code class="codigo">.ayuda-info</code>: ayuda a pedido. Un ícono de información y una
+        línea que dice qué hay detrás; toda la fila es el botón y abre un modal. Es para lo que conviene saber pero no
+        hace falta leer siempre, como los motivos de los bloques apagados del calendario.</p></details>
+    </div>
+    <div class="muestra-fila mt-4">
+      <span class="contador"><i class="fa-regular fa-clock"></i> 05:12</span>
+      <span class="contador contador-urgente"><i class="fa-regular fa-clock"></i> 00:23</span>
+      <span class="sutil">El contador se pone rojo bajo el minuto.</span>
+    </div>
+  </div>
+
+  <div class="muestra">
+    <h4>El día del encargado</h4>
+    <p class="sutil mb-2">El tramo en curso.</p>
+    <details class="mas-info"><summary>Más información</summary><p class="sutil">El tramo en curso lleva filo rojo y la palabra «Ahora». La línea de tiempo marca dónde
+      está la hora real, y las reservas de las próximas horas van en tarjetas grises que se despliegan.</p></details>
+    <div class="tramos" style="max-width:520px">
+      <div class="tramo">Apertura<span>5 min</span></div>
+      <div class="tramo tramo-uso tramo-actual"><em class="tramo-ahora">Ahora</em>Uso del grupo<span>quedan 32 min</span></div>
+      <div class="tramo">Supervisión<span>25 min</span></div>
+    </div>
+    <div class="rejilla rejilla-2 mt-4">
+      <div class="linea-tiempo">
+        <div class="hito hito-hecho"><strong class="fuerte">11:00 – 13:00</strong><div class="sutil">B-105 · Física</div></div>
+        <div class="hito hito-ahora">Ahora · 14:40</div>
+        <div class="hito hito-activo"><strong class="fuerte">14:00 – 16:00</strong><div class="sutil">A-201 · Química</div></div>
+        <div class="hito"><strong class="fuerte">17:00 – 19:00</strong><div class="sutil">C-402 · Circuitos</div></div>
+      </div>
+      <div>
+        <details class="tarjeta desplegable">
+          <summary><strong class="fuerte">C-402 · Circuitos</strong><span class="mini">17:00 a 19:00</span>
+            <span class="estado estado-ok">Aprobado</span></summary>
+          <div class="desplegable-cuerpo"><p class="sutil">Grupo y materiales.</p></div>
+        </details>
+        <details class="tarjeta desplegable">
+          <summary><strong class="fuerte">D-101 · Cómputo</strong><span class="mini">20:00 a 21:00</span>
+            <span class="estado estado-ok">Aprobado</span></summary>
+          <div class="desplegable-cuerpo"><p class="sutil">Grupo y materiales.</p></div>
+        </details>
+      </div>
+    </div>
+  </div>
+
+  <!-- ---------------- Mensajería ---------------- -->
+  <h2 class="mt-5 mb-3">9 · Mensajería</h2>
+  <div class="muestra">
+    <div class="conversacion-cuerpo" style="border-radius:var(--r-tarjeta);border:var(--capilar) solid var(--linea)">
+      <div class="mensaje">La bureta MAT-0102 llegó con la escala borrada.<div class="mensaje-firma">Persona 01 · hace 12 min</div></div>
+      <div class="mensaje mensaje-mio">Ya la reemplacé con la MAT-0140. Paso a cerrar el hilo.<div class="mensaje-firma">Tú · hace 4 min</div></div>
+      <div class="mensaje mensaje-sistema"><span class="etiqueta etiqueta-bot">UTPLabs Bot</span>
+        <div class="mt-1">El encargado canceló RES-000106. Motivo: falla de equipos o instalaciones.</div>
+        <div class="mensaje-firma">Mensaje automático · prioritario</div></div>
+    </div>
+    <p class="sutil mt-3">El sistema firma lo suyo.</p>
+    <details class="mas-info"><summary>Más información</summary><p class="sutil">Lo que escribe el sistema va firmado y con filo rojo, para que nadie crea que le contestó
+      una persona.</p></details>
+  </div>
+
+  <div class="muestra">
+    <h4>Lista de hilos y adjuntos</h4>
+    <p class="sutil mb-2">Lista en grupos.</p>
+    <details class="mas-info"><summary>Más información</summary><p class="sutil">La lista se parte en grupos. En celular se ve la lista o el hilo, uno a la vez. En JavaScript
+      el hilo entero se arma con <code class="codigo">UI.vistaHilo(hilo, usuario, opciones)</code>, que usan todos
+      los portales.</p></details>
+    <div class="mensajeria-lista" style="max-width:360px;border:var(--capilar) solid var(--linea);border-radius:var(--r-tarjeta);overflow:hidden">
+      <div class="hilo-grupo">Abiertos</div>
+      <button class="hilo activo" type="button">
+        <span class="hilo-linea"><span class="hilo-titulo">Material defectuoso</span><span class="punto-aviso">1</span></span>
+        <span class="mini">Lo atiende Persona Demo 21 · hace 5 min</span>
+        <span class="hilo-resumen">Ya la reemplacé con la MAT-0140.</span>
+      </button>
+      <div class="hilo-grupo">Cerrados</div>
+      <button class="hilo hilo-cerrado" type="button">
+        <span class="hilo-linea"><span class="hilo-titulo">Falla del sistema</span><span class="estado estado-ok">Resuelto</span></span>
+        <span class="hilo-resumen">Era el reloj del servidor, ya está corregido.</span>
+      </button>
+    </div>
+    <div class="adjuntos-previa mt-3">
+      <div class="adjunto-miniatura" style="background:var(--papel-3)"></div>
+      <div class="adjunto-miniatura" style="background:var(--linea)"></div>
+      <span class="mini" style="align-self:center">Hasta 3 imágenes por hilo, JPG o PNG de 5 MB, verificadas por su contenido.</span>
+    </div>
+  </div>
+
+  <div class="muestra">
+    <h4>Mensajería del personal</h4>
+    <p class="sutil mb-2">Una fila por persona.</p>
+    <details class="mas-info"><summary>Más información</summary><p class="sutil">Coordinación, SAE y administración. Cada fila es una persona, agrupada por rol: solo los
+      roles que la matriz de canales permite. Con los alumnos no se dibuja ningún grupo, ni siquiera deshabilitado.
+      Un mensaje atado a un reporte de daño lleva su número y las fotos de evidencia.</p></details>
+    <div class="rejilla rejilla-2">
+      <div class="mensajeria-lista" style="border:var(--capilar) solid var(--linea);border-radius:var(--r-tarjeta);overflow:hidden">
+        <div class="hilo-grupo">Encargados · 2</div>
+        <button class="hilo hilo-persona" type="button">
+          <span class="avatar" aria-hidden="true">ÓH</span>
+          <span class="hilo-texto">
+            <span class="hilo-linea"><span class="hilo-titulo">Persona Demo 21</span>
+              <span class="fila-apretada"><span class="punto-aviso">2</span><span class="mini nowrap">ayer</span></span></span>
+            <span class="mini">Encargado del aula</span>
+            <span class="hilo-resumen">Bot: Cancelación de RES-000106 (M-310, Simulación Clínica).</span>
+          </span>
+        </button>
+        <div class="hilo-grupo">SAE · 1</div>
+        <button class="hilo hilo-persona activo" type="button">
+          <span class="avatar avatar-rojo" aria-hidden="true">JP</span>
+          <span class="hilo-texto">
+            <span class="hilo-linea"><span class="hilo-titulo">Persona Demo 25</span><span class="mini nowrap">recién</span></span>
+            <span class="mini">Gestor SAE</span>
+            <span class="hilo-resumen">Tú: Reporte de daño N.º 2 · RES-000101, aula A-201.</span>
+          </span>
+        </button>
+      </div>
+      <div class="conversacion-cuerpo" style="border-radius:var(--r-tarjeta);border:var(--capilar) solid var(--linea)">
+        <div class="mensaje mensaje-mio">
+          <div class="mensaje-cabeza"><span class="etiqueta etiqueta-contorno">Reporte de daño N.º 2</span></div>
+          <div class="mensaje-texto">Reporte de daño N.º 2 · RES-000101, aula A-201.
+Total: S/ 52.50. Va 1 foto de evidencia.</div>
+          <div class="mensaje-adjuntos"><span class="adjunto-miniatura" style="background:var(--rojo)"></span></div>
+          <div class="mensaje-firma">Tú · recién</div>
+        </div>
+      </div>
+    </div>
+    <p class="sutil mt-2">Uso en JavaScript.</p>
+    <details class="mas-info"><summary>Más información</summary><p class="sutil">En JavaScript, la conversación es la misma <code class="codigo">UI.vistaHilo()</code>; la burbuja
+      flotante, <code class="codigo">UI.burbujaChat(usuario)</code>, que se esconde en la pestaña de mensajería.</p></details>
+  </div>
+
+  <div class="muestra">
+    <h4>Campana del alumno</h4>
+    <p class="sutil mb-2">Una sola vía.</p>
+    <details class="mas-info"><summary>Más información</summary><p class="sutil">Una sola vía: no se contesta, y el panel lo dice.</p></details>
+    <div class="campana-panel" style="position:static;width:min(360px,100%)">
+      <div class="campana-cabeza"><strong class="fuerte">Avisos</strong><button class="enlace" type="button">Marcar como leídos</button></div>
+      <div class="campana-nota">Los avisos no se responden. Para escribir, usa Mensajes.</div>
+      <div class="campana-item sin-leer"><i class="fa-solid fa-circle-check"></i>
+        <div><strong class="fuerte">Reserva aprobada</strong><div class="sutil">RES-000103, Laboratorio de Física B-105.</div><div class="mini">hace 2 h</div></div></div>
+      <div class="campana-item"><i class="fa-solid fa-receipt"></i>
+        <div><strong class="fuerte">Compra aceptada</strong><div class="sutil">Boleta BOL-00051 asociada a RES-000101.</div><div class="mini">14 set, 11:00</div></div></div>
+    </div>
+  </div>
+
+  <!-- ---------------- Avisos y vacíos ---------------- -->
+  <!-- ---------------- Diagrama de estado ---------------- -->
+  <h2 class="mt-5 mb-3">10 · Diagrama de estado</h2>
+  <div class="muestra">
+    <h4>Nodos y capas</h4>
+    <p class="sutil mb-3">El mapa del sistema.</p>
+    <details class="mas-info"><summary>Más información</summary><p class="sutil">El mapa del sistema del administrador: tres filas de cajas unidas por una línea.
+      HTML y CSS, sin librerías de diagramas. El punto de color nunca va solo: al lado siempre está el texto.</p></details>
+    <div class="diagrama">
+      <div class="diagrama-capa">
+        <div class="diagrama-capa-titulo">Portales <span>lo que ve la gente</span></div>
+        <div class="diagrama-nodos">
+          <div class="nodo nodo-ok">
+            <div class="nodo-cuerpo">
+              <div class="nodo-nombre">Portal del alumno</div>
+              <div class="nodo-detalle">alumno.labs.example.org</div>
+              <div class="nodo-estado">Operativo</div>
+            </div>
+          </div>
+          <div class="nodo nodo-tibio">
+            <div class="nodo-cuerpo">
+              <div class="nodo-nombre">Correo saliente</div>
+              <div class="nodo-detalle">2 envíos con problemas</div>
+              <div class="nodo-estado">Degradado</div>
+            </div>
+          </div>
+          <div class="nodo nodo-mal">
+            <div class="nodo-cuerpo">
+              <div class="nodo-nombre">Servicio de IA</div>
+              <div class="nodo-detalle">No responde</div>
+              <div class="nodo-estado">Caído</div>
+            </div>
+          </div>
+          <div class="nodo nodo-frio">
+            <div class="nodo-cuerpo">
+              <div class="nodo-nombre">Chatbot</div>
+              <div class="nodo-detalle">Apagado desde administración</div>
+              <div class="nodo-estado">Apagado</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="diagrama-enlace" aria-hidden="true"></div>
+      <div class="diagrama-capa">
+        <div class="diagrama-capa-titulo">Backend</div>
+        <div class="diagrama-nodos">
+          <div class="nodo nodo-ok">
+            <div class="nodo-cuerpo">
+              <div class="nodo-nombre">Backend</div>
+              <div class="nodo-detalle">Spring Boot · servicio simulado</div>
+              <div class="nodo-estado">Operativo</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h2 class="mt-5 mb-3">11 · Avisos, carga y vacío</h2>
+  <div class="muestra">
+    <h4>Cinta fija</h4>
+    <p class="sutil mb-3">Lo que no se puede ignorar.</p>
+    <details class="mas-info"><summary>Más información</summary><p class="sutil">Para lo que no se puede ignorar y no depende de la pantalla en la que uno esté:
+      el bot pausado hace más de una hora, por ejemplo. Va arriba de todo, se queda pegada al hacer scroll
+      y <strong class="fuerte">no lleva botón de cerrar</strong>. Si se pudiera cerrar, no haría falta.</p></details>
+    <div class="cinta-fija" style="position:static;border-radius:var(--r-boton)">El bot lleva 1 h 10 min pausado. Ningún aviso del sistema está saliendo.</div>
+    <p class="mini mt-2">Se usa poco.</p>
+    <details class="mas-info"><summary>Más información</summary><p class="sutil">Se usa poco a propósito: una cinta que aparece por cualquier cosa se vuelve parte del fondo.</p></details>
+
+    <h4 class="mt-4">Reglas de la contraseña</h4>
+    <p class="sutil mb-3">Se marcan al escribir.</p>
+    <details class="mas-info"><summary>Más información</summary><p class="sutil">Acompañan al campo cuando alguien crea su contraseña, y se marcan solas
+      mientras escribe. Delante de cada línea va la palabra «Cumplida» o «Falta» en <code class="codigo">.sr-solo</code>:
+      el estado no puede depender del color ni del icono.</p></details>
+    <ul class="reglas-clave">
+      <li class="regla-clave regla-cumplida"><i class="fa-solid fa-circle-check"></i><span class="sr-solo">Cumplida: </span><span>Entre 10 y 64 caracteres. Una frase con espacios sirve y es más fácil de recordar.</span></li>
+      <li class="regla-clave regla-rota"><i class="fa-solid fa-circle-xmark"></i><span class="sr-solo">Falta: </span><span>Al menos una letra y un número.</span></li>
+      <li class="regla-clave"><i class="fa-solid fa-circle"></i><span class="sr-solo">Pendiente: </span><span>Que no contenga tu código ni tu nombre.</span></li>
+    </ul>
+
+    <h4 class="mt-4">Avisos dentro de la página</h4>
+    <div class="aviso mb-3"><i class="fa-solid fa-circle-info"></i><span>Aviso neutro: algo que conviene saber.</span></div>
+    <div class="aviso aviso-ok mb-3"><i class="fa-solid fa-circle-check"></i><span>Salió bien.</span></div>
+    <div class="aviso aviso-espera mb-3"><i class="fa-solid fa-hourglass-half"></i><span>Falta algo antes de poder seguir.</span></div>
+    <div class="aviso aviso-alto mb-3"><i class="fa-solid fa-circle-exclamation"></i><span>El código o la contraseña no coinciden.</span></div>
+
+    <div class="rejilla rejilla-2 mt-4">
+      <div>
+        <h4 class="mb-2">Cargando</h4>
+        <div class="cargando mb-3"><span class="girador"></span><span>Consultando la disponibilidad…</span></div>
+        <div class="esqueleto esqueleto-titulo"></div>
+        <div class="esqueleto esqueleto-linea"></div>
+        <div class="esqueleto esqueleto-linea"></div>
+      </div>
+      <div>
+        <h4 class="mb-2">Vacío</h4>
+        <div class="vacio">
+          <div class="vacio-icono"><i class="fa-solid fa-inbox"></i></div>
+          <h4>Sin mensajes prioritarios</h4>
+          <p class="sutil">Aquí verás los avisos.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="muestra-fila mt-4">
+      <button class="btn btn-tinta" id="verModal">Ver modal de confirmación</button>
+      <button class="btn btn-contorno" id="verHoja">Ver panel desde abajo</button>
+      <button class="btn btn-linea" id="verTostada">Ver tostada</button>
+    </div>
+  </div>
+
+  <div class="muestra">
+    <h4>Panel que sube desde abajo</h4>
+    <p class="sutil mb-2">Formulario desde abajo.</p>
+    <details class="mas-info"><summary>Más información</summary><p class="sutil">Para un formulario corto que sale de la pantalla en la que uno está, como el reporte de daño.
+      Oscurece el fondo como el modal, pero se pega al borde inferior: la cabecera y el pie quedan fijos y el
+      formulario se desliza entre los dos. En celular ocupa todo el ancho. Cierra con Esc, con la X o tocando el
+      fondo, y devuelve el foco a quien lo abrió. En JavaScript: <code class="codigo">UI.hoja(opciones)</code>, con
+      título, cuerpo, pie y qué hacer al cerrar.</p></details>
+    <div class="dano-item" style="max-width:620px">
+      <div class="dano-item-cabeza"><strong class="fuerte">Material 1</strong><button class="enlace" type="button">Quitar</button></div>
+      <div class="dano-rejilla">
+        <div>
+          <div class="campo"><label for="gsCodigo">Código del material</label>
+            <input id="gsCodigo" type="text" placeholder="Ingresa el código del material" value="MAT-0102">
+            <span class="campo-ayuda">Ejemplo: MAT-0102. Tiene que ser del aula A-201.</span></div>
+          <div class="dano-ficha"><strong class="fuerte">Bureta graduada 25 ml</strong> · valor de reposición S/ 48.00 · gastado</div>
+        </div>
+        <fieldset class="campo"><legend class="etiqueta-campo">Tipo de daño</legend>
+          <div class="opciones-fila">
+            <label class="radio"><input type="radio" name="gsTipo"> Roto completamente</label>
+            <label class="radio"><input type="radio" name="gsTipo" checked> Dañado parcialmente</label>
+          </div></fieldset>
+        <div class="campo con-error"><label for="gsMonto">Monto (S/)</label>
+          <input id="gsMonto" type="text" inputmode="decimal" placeholder="Ingresa el costo de reparación" value="60" aria-invalid="true">
+          <span class="campo-ayuda">Hasta S/ 48.00, el valor de reposición. Ejemplo: 35.50.</span>
+          <p class="campo-error">El monto no puede pasar el valor del material. Este vale S/ 48.00.</p></div>
+        <div class="dano-hueco" aria-hidden="true"></div>
+        <div class="campo dano-ancho"><label for="gsComentario">Comentario</label>
+          <textarea id="gsComentario" rows="2" placeholder="Describe qué le pasó al material"></textarea>
+          <span class="campo-ayuda">Obligatorio. Ejemplo: la escala quedó borrada al limpiarla con acetona.</span></div>
+      </div>
+    </div>
+    <p class="sutil mt-2">Se marca al escribir.</p>
+    <details class="mas-info"><summary>Más información</summary><p class="sutil">El monto que pasa el valor se marca mientras se escribe; lo que falta, recién al intentar
+      enviar. Un material roto completamente no se escribe: sale solo de su valor de reposición, en un campo de solo lectura.</p></details>
+  </div>
+
+  <div class="filo mt-5">
+    <strong class="fuerte">Regla que no se rompe:</strong> nada de <code class="codigo">innerHTML</code> con texto que
+    venga del usuario o de la API. Todo el DOM de los portales se arma con <code class="codigo">UI.el()</code>, que
+    usa <code class="codigo">textContent</code>.
+  </div>
+
+</div>
+</main>
+
+<footer class="pie">
+  <div class="contenedor pie-fin" style="margin-top:0;border-top:none">
+    <span>UTPLabs · guía de estilo</span>
+    <a href="../index.html">Volver a la portada</a>
+  </div>
+</footer>
+
+<script src="datos.js"></script>
+<script src="canales.js"></script>
+<script src="bot.js"></script>
+<script src="ui.js"></script>
+<script>
+document.getElementById("verModal").addEventListener("click", function () {
+  UI.confirmarClave({
+    usuario: { clave: "coord123" },
+    siempre: true,
+    codigoAula: "A-201",
+    titulo: "Poner el laboratorio en mantenimiento",
+    detalle: "Se cancelan las reservas futuras del aula y se avisa a los grupos y a sus encargados.",
+    boton: "Poner en mantenimiento"
+  }, function () { UI.tostada("A-201 quedó en mantenimiento.", "ok"); });
+});
+document.getElementById("verHoja").addEventListener("click", function () {
+  const texto = UI.el("textarea", { id: "gsHojaTexto", rows: "3", placeholder: "Escribe el comentario" });
+  const h = UI.hoja({
+    antetitulo: "Muestra",
+    titulo: "Panel que sube desde abajo",
+    bajada: "El cuerpo se desliza; la cabecera y el pie quedan fijos.",
+    cuerpo: [UI.campo(texto, { etiqueta: "Comentario", ayuda: "Ejemplo: la carcasa se partió al caer de la mesa." })],
+    pie: [
+      UI.el("span", { clase: "mini", texto: "Pie fijo" }),
+      UI.el("div", { clase: "fila-apretada" }, [
+        UI.el("button", { clase: "btn btn-linea", type: "button", texto: "Cerrar", onclick: function () { h.cerrar(); } }),
+        UI.el("button", { clase: "btn btn-primario", type: "button", texto: "Enviar", onclick: function () { h.cerrar(); UI.tostada("Enviado.", "ok"); } })
+      ])
+    ]
+  });
+});
+document.getElementById("verTostada").addEventListener("click", function () {
+  UI.tostada("Comentario guardado. El aviso salió al chat del coordinador.", "ok");
+});
+</script>
+</body>
+</html>

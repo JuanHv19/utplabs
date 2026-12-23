@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-store">
+<meta name="description" content="UTPLabs · reserva de laboratorios de la Universidad Tecnológica del Perú. Los alumnos reservan en grupo desde su portal.">
+<title>UTPLabs · Laboratorios UTP</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous" referrerpolicy="no-referrer">
+<link rel="stylesheet" href="comun/estilos.css">
+</head>
+<!--
+  Portada pública de UTPLabs.
+
+  Acá no hay directorio de portales y no puede haberlo. Los portales del
+  personal —encargado, coordinación, SAE, administración y automatización—
+  son de acceso restringido: se llega a ellos escribiendo su URL, como en
+  cualquier sistema universitario de verdad. Lo único que esta página ofrece
+  es el acceso del alumno, arriba a la derecha.
+
+  Y no es una landing de marketing: es una página corta que dice qué son los
+  laboratorios, cómo se reservan y de qué universidad son. Nada más.
+-->
+<body>
+
+<a class="salto" href="#contenido">Saltar al contenido</a>
+
+<!-- Barra negra institucional, como en utp.edu.pe -->
+<div class="barra-tope">
+  <div class="contenedor">
+    <span>Universidad Tecnológica del Perú</span>
+    <nav class="barra-tope-enlaces" aria-label="Enlaces institucionales">
+      <a href="https://www.utp.edu.pe" target="_blank" rel="noopener">utp.edu.pe</a>
+      <a href="https://class.utp.edu.pe" target="_blank" rel="noopener">UTP+class</a>
+    </nav>
+  </div>
+</div>
+
+<header class="cabecera">
+  <div class="contenedor">
+    <a class="logo" href="index.html" aria-label="UTP+Labs, inicio">
+      <span class="logo-img" aria-hidden="true"></span>
+    </a>
+
+    <nav class="nav" id="navPrincipal" aria-label="Navegación principal">
+      <a href="#laboratorios">Laboratorios</a>
+      <a href="#reservar">Cómo reservar</a>
+      <a href="#utp">La UTP</a>
+    </nav>
+
+    <div class="fila-apretada">
+      <a class="btn btn-primario btn-pildora btn-chico" href="alumno/index.html">Iniciar sesión</a>
+      <button class="nav-movil" type="button" id="btnMenu" aria-label="Abrir menú" aria-expanded="false">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="contenido">
+
+  <!-- ---------------- Qué es ---------------- -->
+  <section class="hero">
+    <div class="contenedor hero-doble">
+      <div>
+        <span class="antetitulo">Laboratorios UTP · Sede&nbsp;Lima&nbsp;Centro</span>
+        <h1 class="mt-3">Reserva el laboratorio de tu <span class="marca">práctica</span>.</h1>
+        <p class="bajada mt-4">Reserva tu aula en grupo.</p>
+
+        <div class="hero-acciones">
+          <a class="btn btn-primario btn-grande" href="alumno/index.html">Iniciar sesión</a>
+          <a class="btn btn-contorno btn-grande" href="#reservar">Cómo reservar</a>
+        </div>
+
+        <p class="hero-nota"><i class="fa-solid fa-user-group" aria-hidden="true"></i>
+          Grupos de 3 a 6 alumnos.</p>
+      </div>
+
+      <div class="hero-foto">
+        <img src="comun/img/Portada.jpg" alt="Alumnos trabajando en un laboratorio de la UTP" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------------- Los laboratorios ---------------- -->
+  <section class="seccion banda-hueso" id="laboratorios">
+    <div class="contenedor">
+      <span class="antetitulo">Qué puedes reservar</span>
+      <h2 class="mt-3">Seis tipos de laboratorio</h2>
+      <p class="bajada mt-2">El tipo fija la duración.</p>
+
+      <div class="rejilla rejilla-fichas mt-5">
+        <article class="tarjeta tarjeta-foto tipo-lab">
+          <img src="comun/img/Quimica.jpeg" alt="Laboratorio de Química" loading="lazy">
+          <div class="tarjeta-foto-cuerpo">
+            <h3>Química</h3>
+            <p class="mini">Bloque de 2 horas</p>
+          </div>
+        </article>
+        <article class="tarjeta tarjeta-foto tipo-lab">
+          <img src="comun/img/Fisica.jpg" alt="Laboratorio de Física" loading="lazy">
+          <div class="tarjeta-foto-cuerpo">
+            <h3>Física</h3>
+            <p class="mini">Bloque de 2 horas</p>
+          </div>
+        </article>
+        <article class="tarjeta tarjeta-foto tipo-lab">
+          <img src="comun/img/Medicina.jpg" alt="Laboratorio de simulación clínica" loading="lazy">
+          <div class="tarjeta-foto-cuerpo">
+            <h3>Medicina</h3>
+            <p class="mini">Bloque de 2 horas</p>
+          </div>
+        </article>
+        <article class="tarjeta tarjeta-foto tipo-lab">
+          <img src="comun/img/Circuitos-y-Sistemas.png" alt="Laboratorio de circuitos y sistemas" loading="lazy">
+          <div class="tarjeta-foto-cuerpo">
+            <h3>Circuitos y Sistemas</h3>
+            <p class="mini">Bloque de 2 horas</p>
+          </div>
+        </article>
+        <article class="tarjeta tarjeta-foto tipo-lab">
+          <img src="comun/img/Computo.jpg" alt="Laboratorio de cómputo" loading="lazy">
+          <div class="tarjeta-foto-cuerpo">
+            <h3>Cómputo</h3>
+            <p class="mini">Bloques de 1 o 2 horas</p>
+          </div>
+        </article>
+        <article class="tarjeta tarjeta-foto tipo-lab">
+          <img src="comun/img/Redes-practica.jpg" alt="Laboratorio de redes y telecomunicaciones" loading="lazy">
+          <div class="tarjeta-foto-cuerpo">
+            <h3>Redes</h3>
+            <p class="mini">Bloques de 1 o 2 horas</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="panel mt-5">
+        <div class="entre mb-2">
+          <strong class="fuerte">Así se reparte un bloque de 2 horas</strong>
+          <span class="etiqueta">Química, Física, Medicina y Circuitos</span>
+        </div>
+        <div class="tramos">
+          <div class="tramo">Apertura y asistencia<span>5 min</span></div>
+          <div class="tramo tramo-uso">Trabajo del grupo<span>1 h 30 min</span></div>
+          <div class="tramo">Revisión de materiales<span>25 min</span></div>
+        </div>
+        <p class="sutil mt-3">Cómputo y Redes: 1 o 2 h.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------------- Cómo reservar ---------------- -->
+  <section class="seccion" id="reservar">
+    <div class="contenedor">
+      <div class="rejilla rejilla-lateral">
+        <div>
+          <span class="antetitulo">En tres pasos</span>
+          <h2 class="mt-3">Cómo se reserva</h2>
+
+          <div class="rejilla rejilla-3 mt-5">
+            <article class="paso">
+              <div class="paso-numero">01</div>
+              <h4>Inicias sesión</h4>
+              <p class="sutil">Con tu código y contraseña.</p>
+              <p class="sutil">No es la de la universidad.</p>
+            </article>
+            <article class="paso">
+              <div class="paso-numero">02</div>
+              <h4>Armas el grupo y eliges el horario</h4>
+              <p class="sutil">Elige un bloque libre.</p>
+            </article>
+            <article class="paso">
+              <div class="paso-numero">03</div>
+              <h4>Esperas la aprobación</h4>
+              <p class="sutil">Coordinación te avisa.</p>
+            </article>
+          </div>
+
+          <div class="cifras mt-5">
+            <div class="cifra-bloque">
+              <div class="cifra">3</div>
+              <p class="sutil mt-1">integrantes como mínimo.</p>
+            </div>
+            <div class="cifra-bloque">
+              <div class="cifra">10 min</div>
+              <p class="sutil mt-1">de tolerancia al llegar.</p>
+            </div>
+            <div class="cifra-bloque">
+              <div class="cifra">2 sem</div>
+              <p class="sutil mt-1">de anticipación máxima.</p>
+            </div>
+          </div>
+        </div>
+
+        <aside class="panel">
+          <span class="antetitulo">Antes de reservar</span>
+          <h3 class="mt-2">Lo que conviene saber</h3>
+          <ul class="lista-marcada mt-4">
+            <li>Todos <strong class="fuerte">matriculados</strong>.</li>
+            <li><strong class="fuerte">1 por tipo</strong> cada 3 días.</li>
+            <li>Cierre diario de <strong class="fuerte">2 h</strong>.</li>
+            <li>El mandil <strong class="fuerte">se compra</strong>.</li>
+            <li>Cobros por el <strong class="fuerte">portal</strong>.</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------------- La UTP ---------------- -->
+  <section class="seccion banda-tinta" id="utp">
+    <div class="contenedor">
+      <div class="rejilla rejilla-2" style="gap:var(--e6)">
+        <div>
+          <span class="antetitulo">La universidad</span>
+          <h2 class="mt-3">Los laboratorios son de la UTP</h2>
+          <p class="mt-3" style="color:#c2c2c2">Se aprende en laboratorio.</p>
+          <p class="mt-1" style="color:#c2c2c2">Cubre la sede <strong style="color:#fff">Lima Centro</strong>.</p>
+          <p class="mt-1" style="color:#c2c2c2"><strong style="color:#fff">Nunca pide tu clave UTP</strong>.</p>
+          <a class="btn btn-primario mt-4" href="https://www.utp.edu.pe" target="_blank" rel="noopener">
+            Ir a utp.edu.pe</a>
+        </div>
+
+        <div>
+          <div class="metricas">
+            <div class="metrica">
+              <div class="cifra">6 días</div>
+              <p class="metrica-pie">de lunes a sábado</p>
+            </div>
+            <div class="metrica">
+              <div class="cifra">6</div>
+              <p class="metrica-pie">tipos de laboratorio</p>
+            </div>
+            <div class="metrica">
+              <div class="cifra">8</div>
+              <p class="metrica-pie">aulas en el calendario</p>
+            </div>
+            <div class="metrica">
+              <div class="cifra">2026-2</div>
+              <p class="metrica-pie">ciclo académico en curso</p>
+            </div>
+          </div>
+
+          <div class="acceso-nota mt-4">
+            <i class="fa-solid fa-circle-question" aria-hidden="true"></i>
+            <span>¿Sin acceso? Ve al login.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="pie">
+  <div class="contenedor">
+    <div class="pie-rejilla">
+      <div class="pie-columna">
+        <a class="logo" href="index.html" aria-label="UTP+Labs, inicio">
+          <span class="logo-img" aria-hidden="true"></span>
+        </a>
+        <p class="mini" style="color:#8a8a8a;max-width:34ch">Laboratorios de la UTP.</p>
+      </div>
+      <div class="pie-columna">
+        <h4>Laboratorios</h4>
+        <a href="#laboratorios">Tipos de laboratorio</a>
+        <a href="#reservar">Cómo reservar</a>
+        <a href="alumno/index.html">Iniciar sesión</a>
+      </div>
+      <div class="pie-columna">
+        <h4>Universidad</h4>
+        <a href="https://www.utp.edu.pe" target="_blank" rel="noopener">utp.edu.pe</a>
+        <a href="https://class.utp.edu.pe" target="_blank" rel="noopener">UTP+class</a>
+        <a href="https://contrasena.utp.edu.pe" target="_blank" rel="noopener">Restablecer contraseña UTP</a>
+      </div>
+    </div>
+    <div class="pie-fin">
+      <span>Universidad Tecnológica del Perú</span>
+      <!-- Los dos accesos del equipo: no son parte del sitio, son herramientas
+           del prototipo. Ningún portal del personal se enlaza desde acá. -->
+      <span class="fila-apretada">
+        <a href="comun/guia-de-estilo.html">Guía de estilo</a>
+        <button class="enlace" type="button" id="btnReiniciar">Reiniciar datos de la demo</button>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script src="comun/datos.js"></script>
+<script src="comun/canales.js"></script>
+<script src="comun/bot.js"></script>
+<script src="comun/ui.js"></script>
+<script>
+(function () {
+  var btn = document.getElementById("btnMenu");
+  var nav = document.getElementById("navPrincipal");
+  btn.addEventListener("click", function () {
+    var abierta = nav.classList.toggle("abierta");
+    btn.setAttribute("aria-expanded", abierta ? "true" : "false");
+  });
+
+  document.getElementById("btnReiniciar").addEventListener("click", function () {
+    UI.modal({
+      antetitulo: "Prototipo",
+      titulo: "¿Reiniciar los datos de la demo?",
+      bajada: "Borra lo guardado aquí.",
+      acciones: [
+        { texto: "Cancelar", clase: "btn-linea" },
+        { texto: "Reiniciar", clase: "btn-primario", onclick: function () {
+            try {
+              Object.keys(localStorage)
+                .filter(function (k) { return k.indexOf("utplabs") === 0; })
+                .forEach(function (k) { localStorage.removeItem(k); });
+              Object.keys(sessionStorage)
+                .filter(function (k) { return k.indexOf("utplabs") === 0; })
+                .forEach(function (k) { sessionStorage.removeItem(k); });
+            } catch (e) {}
+            UI.tostada("Datos de la demo reiniciados.", "ok");
+          } }
+      ]
+    });
+  });
+})();
+</script>
+</body>
+</html>

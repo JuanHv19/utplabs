@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+*.log
+*.zip
+*.bak
+*.pem
+*.key
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+node_modules/
+__pycache__/
+CREDENCIALES*
+TARJETAS*

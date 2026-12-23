@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>403 · Acceso denegado · UTPLabs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700;800&display=swap" rel="stylesheet">
+<!--
+  Página de error 403 de UTPLabs. La sirve servidor de ejemplo con error_page desde
+  /errores/ en el dominio principal y en los ocho portales (ver
+  snippets/utplabs-errores.conf). Todo el estilo va adentro: tiene que verse
+  bien aunque falle lo demás. Las doce salen de la misma plantilla.
+-->
+<style>
+  :root { --rojo: #d3052d; --rojo-vivo: #e5163f; --tinta: #050505; --gris-texto: #444444;
+          --linea: #e2e2e2; --linea-firme: #d0d0d0; }
+  * { box-sizing: border-box; margin: 0; }
+  body { min-height: 100vh; display: flex; flex-direction: column; background: #fff; color: var(--tinta);
+         font-family: "Libre Franklin", -apple-system, "Segoe UI", Roboto, sans-serif; }
+  .tope { background: var(--tinta); color: #b9b9b9; font-size: 0.78rem; padding: 9px 16px; }
+  .cabecera { border-bottom: 0.8px solid var(--linea); padding: 16px; }
+  .marca { display: block; height: 22px; aspect-ratio: 955 / 159;
+           background: url("/comun/img/utp-labs.png") left center / contain no-repeat; }
+  main { flex: 1; display: flex; align-items: center; padding: 48px 16px 56px; }
+  .caja { width: 100%; max-width: 640px; margin: 0 auto; }
+  .antetitulo { display: inline-flex; align-items: center; gap: 10px; color: var(--rojo);
+                font-size: 0.74rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
+  .antetitulo::before { content: ""; width: 26px; height: 2px; background: var(--rojo); }
+  .numero { font-weight: 800; font-size: clamp(4.5rem, 18vw, 7.5rem); line-height: 0.9; letter-spacing: -0.04em; margin-top: 16px; }
+  h1 { font-size: clamp(1.45rem, 4.5vw, 2rem); line-height: 1.2; margin-top: 12px; }
+  .texto { color: var(--gris-texto); font-size: 1.05rem; line-height: 1.55; margin-top: 10px; }
+  .texto + .texto { margin-top: 4px; }
+  .acciones { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; border: 0.8px solid transparent;
+         border-radius: 6px; padding: 11px 18px; font: inherit; font-size: 0.93rem; font-weight: 600; text-decoration: none; cursor: pointer; }
+  .btn-primario { background: var(--rojo); color: #fff; }
+  .btn-primario:hover { background: var(--rojo-vivo); }
+  .btn-linea { background: #fff; color: var(--tinta); border-color: var(--linea-firme); }
+  .btn-linea:hover { border-color: var(--tinta); }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--rojo); outline-offset: 3px; }
+  .pie { border-top: 0.8px solid var(--linea); color: #6b6b6b; font-size: 0.78rem; padding: 14px 16px; }
+  .pie a { color: inherit; }
+</style>
+</head>
+<body>
+<div class="tope">Universidad Tecnológica del Perú</div>
+<header class="cabecera"><span class="marca" role="img" aria-label="UTP+Labs"></span></header>
+<main>
+  <div class="caja">
+    <span class="antetitulo">Error 403 · Acceso denegado</span>
+    <p class="numero" aria-hidden="true">403</p>
+    <h1>No tienes permiso para ver esto</h1>
+    <p class="texto">Esta sección es privada.</p>
+    <p class="texto">Vuelve al inicio.</p>
+    <div class="acciones">
+      <a class="btn btn-primario" href="/">Ir al inicio</a>
+      <button class="btn btn-linea" type="button" id="volver" hidden>Volver a la página anterior</button>
+    </div>
+  </div>
+</main>
+<footer class="pie">UTPLabs · <a href="https://labs.example.org/">labs.example.org</a></footer>
+<script>
+(function () {
+  var volver = document.getElementById("volver");
+  if (history.length < 2) return;
+  volver.hidden = false;
+  volver.addEventListener("click", function () { history.back(); });
+})();
+</script>
+</body>
+</html>
